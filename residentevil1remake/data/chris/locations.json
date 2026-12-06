@@ -55,7 +55,8 @@
             "Broken Flamethrower",
             "Golden Arrow",
             "Fuel Supply Capsule - Empty",
-            "Fuel Supply Capsule - Filled",
+            "Fuel Supply Capsule - Filled And Open",
+            "Fuel Supply Capsule - Filled And Closed",
             "Emblem Key",
             "Shaft",
             "Insecticide",
@@ -68,7 +69,6 @@
             "Star Crest",
             "Sun Crest",
             "Bee Specimen",
-            "Lure of a Bee",
             "X-ray of CLARK",
             "X-ray of GAIL",
             "Dog Collar",
@@ -339,7 +339,7 @@
     {
         "name": "Bar - Bookshelf Behind Cabinet",
         "region": "Bar",
-        "original_item": "Musical Score - Sheet",
+        "original_item": "Musical Score - Book",
         "condition": {},
         "item_object": "",
         "parent_object": "",
@@ -1577,7 +1577,7 @@
         "parent_object": "",
         "folder_path": "",
         "forbid_item": [],
-        "force_item": "Shaft"
+        "randomized": 0
     },
     {
         "name": "Enrico",
@@ -1665,7 +1665,7 @@
         "parent_object": "",
         "folder_path": "",
         "forbid_item": [],
-        "force_item": "Cylinder"
+        "force_item": ""
     },
     {
         "name": "GCR - Garbage Compactor",
@@ -2442,7 +2442,6 @@
         "item_object": "",
         "parent_object": "",
         "folder_path": "",
-        "id": 133,
         "victory": true
     }
 ]

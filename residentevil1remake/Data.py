@@ -36,7 +36,7 @@ class Data:
         # Add standard regions
         ###
 
-        new_region_table = load_data_file(character, 'regions.json')
+        new_region_table = load_data_file('regions.json')
         Data.region_table.extend([
             {
                 **reg,
@@ -70,7 +70,7 @@ class Data:
         ###
 
         added_connections = []
-        new_region_connections_table = load_data_file(character, 'region_connections.json')
+        new_region_connections_table = load_data_file('region_connections.json')
 
         for conn in new_region_connections_table:
             connection_path = f"{conn['from'] + scenario_suffix} to {conn['to'] + scenario_suffix}"
@@ -124,11 +124,11 @@ class Data:
         # Add item table for all difficulties
         ###
         
-        new_item_table = load_data_file(character, 'items.json')
+        new_item_table = load_data_file('items.json')
         Data.item_table.extend([
             { 
                 **item, 
-                'id': item['id'] if item.get('id') else item_start + key
+                'id': item['id'] if item.get('id') else item_start + key + 1
             } 
             for key, item in enumerate(new_item_table)
         ])

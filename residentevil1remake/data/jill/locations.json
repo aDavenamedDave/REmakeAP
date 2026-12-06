@@ -13,7 +13,7 @@
     {
         "name": "MH - Barry",  
         "region": "Main Hall",
-        "original_item": "Lock Pick",
+        "original_item": "LockPick",
         "condition": {},
         "item_object": "i043",
         "parent_object": "",
@@ -973,7 +973,7 @@
     {
         "name": "FTR - Insect Display",
         "region": "Fish Tank Room",
-        "original_item": "Lure Without Hook",
+        "original_item": "Lure Of A Bee",
         "condition": {},   
         "locval": 91,
         "item_object": "i115",
@@ -987,7 +987,7 @@
         "region": "Fish Tank Room",
         "original_item": "Wind Crest",
         "condition": {
-            "items":["Lure Without Hook", "Bee Specimen", "Fishhook"]
+            "items":["Lure Of A Bee", "Bee Specimen", "Fishhook"]
         },   
         "locval": 92,
         "item_object": "i057",
@@ -1073,7 +1073,7 @@
         "region": "Death Passage",
         "original_item": "Armor Key",
         "condition": {
-            "items":["Collar - Imitation of a Key"]
+            "items":["Dog Collar"]
         },    
         "item_object": "i046",
         "parent_object": "",
@@ -1350,7 +1350,7 @@
     {
         "name": "OP - Forest's Corpse",
         "region": "Outside Patio",
-        "original_item": "Grenade Launcher - Grenade",
+        "original_item": "Grenade Launcher - Grenade Rounds",
         "condition":{
             
         },
@@ -1926,7 +1926,7 @@
     {
         "name": "REC - Bar Downstairs, Book",
         "region": "Rec Room",
-        "original_item": "Red Book - Unprinted Book",
+        "original_item": "Red Book",
         "condition":{},
         "locval": 142,
         "item_object": "i089",
@@ -2072,7 +2072,7 @@
         "region": "Plant 42 Room",
         "original_item": "Helmet Key",
         "condition":{
-            "items": ["Collar - Imitation of a Key", "Armor Key"]
+            "items": ["Dog Collar", "Armor Key"]
         },
         "locval": 150,
         "item_object": "i048",
@@ -2336,7 +2336,7 @@
     {
         "name": "VDR - Secret Editing Room",
         "region": "Visual Data Room",
-        "original_item": "Key for the Power Area",
+        "original_item": "Key For Power Area",
         "condition":{},
         "locval": 163,
         "item_object": "i054",
@@ -2434,7 +2434,7 @@
         "region": "Heliport",
         "condition": {
             "items": ["Stone and Metal Object", 
-                        "Key for Power Area", 
+                        "Key For Power Area", 
                         "Metal Object", 
                         "Jewelry Box - Stone Ring", 
                         "Last Book Volume 1", 
@@ -2447,7 +2447,6 @@
         "item_object": "",
         "parent_object": "",
         "folder_path": "",
-        "id": null,
         "victory": true
     }
 ]
