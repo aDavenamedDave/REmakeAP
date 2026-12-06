@@ -642,8 +642,7 @@
         "from": "Room 003",
         "to": "Plant 42 Room",
         "condition":{
-            "items": ["Red Book"],
-            "locations":["OUTB - Dog"]
+            "items": ["Red Book"]
         }
     },
     {
