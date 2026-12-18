@@ -310,20 +310,6 @@
     "game_flag": 85
   },
   {
-    "name": "SDR - Cabinet in Corner",
-    "region": "Small Dining Room",
-    "original_item": "Handgun Magazine",
-    "condition": {
-      "items": [
-        "Lighter"
-      ]
-    },
-    "locval": 72,
-    "forbid_item": [],
-    "force_item": "",
-    "game_flag": 86
-  },
-  {
     "name": "CP2 - Boxes by West Door",
     "region": "Concrete Passage 2",
     "original_item": "Handgun Magazine",
@@ -370,6 +356,20 @@
     "forbid_item": [],
     "force_item": "",
     "game_flag": 90
+  },
+  {
+    "name": "SDR - Cabinet in Corner",
+    "region": "Small Dining Room",
+    "original_item": "Handgun Magazine",
+    "condition": {
+      "items": [
+        "Lighter"
+      ]
+    },
+    "locval": 72,
+    "forbid_item": [],
+    "force_item": "",
+    "game_flag": 92
   },
   {
     "name": "SL - Desk by Chessboard",
@@ -1849,7 +1849,7 @@
   {
     "name": "VDR - Shelf near Entrance",
     "region": "Visual Data Room",
-    "original_item": "MO Disk 2",
+    "original_item": "MO Disk 3",
     "condition": {},
     "locval": 161,
     "forbid_item": [],
@@ -1969,7 +1969,7 @@
   {
     "name": "LS - On Gurney",
     "region": "Laboratory Stairway",
-    "original_item": "MO Disk 3",
+    "original_item": "MO Disk 2",
     "condition": {},
     "locval": 159,
     "forbid_item": [],
