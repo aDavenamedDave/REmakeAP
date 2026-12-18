@@ -957,7 +957,7 @@
     "locval": 61,
     "forbid_item": [],
     "force_item": "",
-    "game_flag": "133"
+    "game_flag": 143
   },
   {
     "name": "TR - Bull Mount",
@@ -967,7 +967,7 @@
     "locval": 62,
     "forbid_item": [],
     "force_item": "",
-    "game_flag": 132
+    "game_flag": 142
   },
   {
     "name": "TR - North West Cabinet",
@@ -1812,7 +1812,7 @@
     "locval": 159,
     "forbid_item": [],
     "force_item": "",
-    "game_flag": 385
+    "game_flag": 406
   },
   {
     "name": "OR - Shelf by Fan",
@@ -1922,7 +1922,7 @@
     "locval": 161,
     "forbid_item": [],
     "force_item": "",
-    "game_flag": 406
+    "game_flag": 385
   },
   {
     "name": "VDR - Cupboard in Corner",
