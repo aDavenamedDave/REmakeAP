@@ -1074,15 +1074,6 @@
         "game_flag": 191
     },
     {
-        "name": "ARWT - Floor Halfway in Room",
-        "region": "Aqua Ring Water Tank",
-        "original_item": "Assault Shotgun",
-        "condition": {},
-        "forbid_item": [],
-        "randomized": 0,
-        "game_flag": 191
-    },
-    {
         "name": "LC - Under 2nd Cabinet",
         "region": "'L' Corridor",
         "original_item": "Handgun Magazine",
@@ -1498,6 +1489,15 @@
         "forbid_item": [],
         "force_item": "",
         "game_flag": 260
+    },
+    {
+        "name": "ARWT - Floor Halfway in Room",
+        "region": "Aqua Ring Water Tank",
+        "original_item": "Assault Shotgun",
+        "condition": {},
+        "forbid_item": [],
+        "randomized": 0,
+        "game_flag": 281
     },
     {
         "name": "TSR - Right Side",
