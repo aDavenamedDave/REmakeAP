@@ -336,6 +336,9 @@
     "condition": {
       "locations": [
         "DP - Trap in Passage"
+      ],            
+      "items": [
+        "Dog Collar"
       ]
     },
     "locval": 40,
@@ -350,26 +353,15 @@
     "condition": {
       "locations": [
         "DP - Trap in Passage"
+      ],            
+      "items": [
+        "Dog Collar"
       ]
     },
     "locval": 38,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 90
-  },
-  {
-    "name": "SDR - Cabinet in Corner",
-    "region": "Small Dining Room",
-    "original_item": "Handgun Magazine",
-    "condition": {
-      "items": [
-        "Lighter"
-      ]
-    },
-    "locval": 72,
-    "forbid_item": [],
-    "force_item": "",
-    "game_flag": 92
   },
   {
     "name": "SL - Desk by Chessboard",
@@ -390,6 +382,20 @@
     "forbid_item": [],
     "force_item": "",
     "game_flag": 96
+  },
+  {
+    "name": "SDR - Cabinet in Corner",
+    "region": "Small Dining Room",
+    "original_item": "Handgun Magazine",
+    "condition": {
+      "items": [
+        "Lighter"
+      ]
+    },
+    "locval": 72,
+    "forbid_item": [],
+    "force_item": "",
+    "game_flag": 98
   },
   {
     "name": "MC - By Mirror at End of Corridor",

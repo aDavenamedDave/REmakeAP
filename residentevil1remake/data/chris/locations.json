@@ -324,19 +324,6 @@
         "game_flag": 78
     },
     {
-        "name": "EWS - Floor Resupply Three",
-        "region": "East Wing Storeroom",
-        "original_item": "Shotgun Shells",
-        "condition": {
-            "locations": [
-                "DP - Trap in Passage"
-            ]
-        },
-        "forbid_item": [],
-        "force_item": "",
-        "game_flag": 79
-    },
-    {
         "name": "GS - Floor by Door",
         "region": "Garden Shed",
         "original_item": "Shotgun Shells",
@@ -411,12 +398,15 @@
         "game_flag": 87
     },
     {
-        "name": "EWS - Floor Resupply Two",
+        "name": "EWS - Floor Resupply Three",
         "region": "East Wing Storeroom",
-        "original_item": "Handgun Magazine",
+        "original_item": "Shotgun Shells",
         "condition": {
             "locations": [
                 "DP - Trap in Passage"
+            ],            
+            "items": [
+                "Dog Collar"
             ]
         },
         "forbid_item": [],
@@ -430,17 +420,27 @@
         "condition": {
             "locations": [
                 "DP - Trap in Passage"
+            ],            
+            "items": [
+                "Dog Collar"
             ]
         },
         "forbid_item": [],
         "force_item": "",
         "game_flag": 90
     },
-    {
-        "name": "SDR - Cabinet in Corner",
-        "region": "Small Dining Room",
+        {
+        "name": "EWS - Floor Resupply Two",
+        "region": "East Wing Storeroom",
         "original_item": "Handgun Magazine",
-        "condition": {},
+        "condition": {
+            "locations": [
+                "DP - Trap in Passage"
+            ],            
+            "items": [
+                "Dog Collar"
+            ]
+        },
         "forbid_item": [],
         "force_item": "",
         "game_flag": 92
@@ -471,6 +471,15 @@
         "forbid_item": [],
         "force_item": "",
         "game_flag": 96
+    },
+    {
+        "name": "SDR - Cabinet in Corner",
+        "region": "Small Dining Room",
+        "original_item": "Handgun Magazine",
+        "condition": {},
+        "forbid_item": [],
+        "force_item": "",
+        "game_flag": 98
     },
     {
         "name": "MC - By Mirror at End of Corridor",
