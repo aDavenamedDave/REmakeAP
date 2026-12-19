@@ -152,15 +152,20 @@ class Data:
 
         new_location_table = load_data_file(character, 'locations.json')
         Data.location_table.extend([
-            { 
-                **loc, 
-                'id': loc['id'] if loc.get('id') else location_start + key,
+            {
+                **loc,
+                'id': character_offsets[character] + (
+                    loc['id']
+                    if loc.get('id') is not None
+                    else loc['game_flag']
+                ),
                 'region': loc['region'] + scenario_suffix, # add the scenario abbreviation so they're unique
                 'character': character,
                 'scenario': scenario,
                 'difficulty': None
             }
-            for key, loc in enumerate(new_location_table)
+            for loc in new_location_table
+            if loc.get('id') is not None or loc.get('game_flag') != 'undefined'
         ])
 
         ###
@@ -171,13 +176,18 @@ class Data:
 
         if len(hardcore_location_table) > 0:
             Data.location_table.extend([
-                { 
-                    **loc, 
-                    'id': loc['id'] if loc.get('id') else location_start + key + hardcore_offset,
+                {
+                    **loc,
+                    'id': character_offsets[character] + (
+                        loc['id']
+                        if loc.get('id') is not None
+                        else loc['game_flag']
+                    ),
                     'region': loc['region'] + scenario_suffix_hardcore, # add the scenario abbreviation so they're unique
                     'character': character,
                     'scenario': scenario,
                     'difficulty': 'hardcore'
                 }
-                for key, loc in enumerate(hardcore_location_table)
+                for loc in hardcore_location_table
+                if loc.get('id') is not None or loc.get('game_flag') != 'undefined'
             ])
