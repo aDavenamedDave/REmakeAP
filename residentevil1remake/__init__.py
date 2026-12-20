@@ -97,8 +97,9 @@ class ResidentEvil1Remake(World):
                     location.item_rule = lambda item: not item.advancement
                 #end if
   ######################################################################################################################################################################################################################              
-               # if self._format_option_text(self.options.early_weapon_for_chris) == 'True': not sure if this is done right so commented out for now
-                    # something that makes "MH - Main Hall Floor" location guaranteed to be one of the weapons available to chris
+               # if self._format_option_text(self.options.early_weapon_for_chris) == 'Earlygun': not sure if this is done right so commented out for now
+                # elif self._format_option_text(self.options.early_weapon_for_chris) == 'Plant':    
+                    # something that makes "MH - Main Hall Floor" location guaranteed to be one of the weapons available to chris for first option; guarantee a weapon before plant 42 for plant
  ####################################################################################################################################################################################################
                     
                 
