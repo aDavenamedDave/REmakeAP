@@ -13,7 +13,6 @@
     "region": "Attic",
     "original_item": "Mask Without Nose",
     "condition": {},
-    "locval": 77,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 17
@@ -32,7 +31,6 @@
     "region": "Materials Room",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 56,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 24
@@ -42,7 +40,6 @@
     "region": "Materials Room",
     "original_item": "Acid Rounds",
     "condition": {},
-    "locval": 57,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 25
@@ -52,7 +49,6 @@
     "region": "Materials Room",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 58,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 26
@@ -62,7 +58,6 @@
     "region": "Materials Room",
     "original_item": "Battery",
     "condition": {},
-    "locval": 59,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 30
@@ -72,7 +67,6 @@
     "region": "Northern Corridor",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 7,
     "game_flag": 32
   },
   {
@@ -80,7 +74,6 @@
     "region": "Sliding Trap Room",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 80,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 33
@@ -90,7 +83,6 @@
     "region": "Secret Passage",
     "original_item": "Last Book Volume 1",
     "condition": {},
-    "locval": 47,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 34
@@ -100,7 +92,6 @@
     "region": "Elevator Corridor",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 53,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 35
@@ -110,7 +101,6 @@
     "region": "Elevator Corridor",
     "original_item": "Red Herb",
     "condition": {},
-    "locval": 55,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 36
@@ -120,7 +110,6 @@
     "region": "Elevator Corridor",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 54,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 37
@@ -130,7 +119,6 @@
     "region": "'C' Corridor",
     "original_item": "Wooden Mount",
     "condition": {},
-    "locval": 78,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 38
@@ -140,7 +128,6 @@
     "region": "Small Storeroom",
     "original_item": "Broken Shotgun",
     "condition": {},
-    "locval": 11,
     "forbid_item": [],
     "game_flag": 64
   },
@@ -153,7 +140,6 @@
         "Lighter"
       ]
     },
-    "locval": 74,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 65
@@ -163,7 +149,6 @@
     "region": "Small Storeroom",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 10,
     "forbid_item": [],
     "game_flag": 66
   },
@@ -172,7 +157,6 @@
     "region": "Small Storeroom",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 12,
     "game_flag": 67
   },
   {
@@ -180,7 +164,6 @@
     "region": "East Wing Storeroom",
     "original_item": "Fuel Canteen",
     "condition": {},
-    "locval": 36,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 68
@@ -195,7 +178,6 @@
         "Armor Key"
       ]
     },
-    "locval": 150,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 69
@@ -205,7 +187,6 @@
     "region": "Residence Medical Room",
     "original_item": "Empty Bottle",
     "condition": {},
-    "locval": 75,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 72
@@ -215,7 +196,6 @@
     "region": "Residence Medical Room",
     "original_item": "Empty Bottle",
     "condition": {},
-    "locval": 76,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 73
@@ -225,7 +205,6 @@
     "region": "Residence Medical Room",
     "original_item": "Empty Bottle",
     "condition": {},
-    "locval": 85,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 74
@@ -235,7 +214,6 @@
     "region": "Residence Medical Room",
     "original_item": "Empty Bottle",
     "condition": {},
-    "locval": 94,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 75
@@ -245,7 +223,6 @@
     "region": "Garden Shed",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 41,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 79
@@ -255,7 +232,6 @@
     "region": "Garden Shed",
     "original_item": "First Aid Spray",
     "condition": {},
-    "locval": 43,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 80
@@ -265,7 +241,6 @@
     "region": "Small Library",
     "original_item": "Lighter",
     "condition": {},
-    "locval": 0,
     "forbid_item": {},
     "game_flag": 81
   },
@@ -274,7 +249,6 @@
     "region": "Art Room",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 19,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 82
@@ -284,7 +258,6 @@
     "region": "Kitchen",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 93,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 83
@@ -294,7 +267,6 @@
     "region": "Mirror Corridor",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 50,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 84
@@ -304,7 +276,6 @@
     "region": "Small Dining Room",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 73,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 85
@@ -314,7 +285,6 @@
     "region": "Concrete Passage 2",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 98,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 86
@@ -324,7 +294,6 @@
     "region": "Concrete Passage 2",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 97,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 87
@@ -341,7 +310,6 @@
         "Dog Collar"
       ]
     },
-    "locval": 40,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 89
@@ -358,7 +326,6 @@
         "Dog Collar"
       ]
     },
-    "locval": 38,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 90
@@ -368,7 +335,6 @@
     "region": "Small Library",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 83,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 95
@@ -378,7 +344,6 @@
     "region": "Cabin",
     "original_item": "Square Crank",
     "condition": {},
-    "locval": 107,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 96
@@ -392,7 +357,6 @@
         "Lighter"
       ]
     },
-    "locval": 72,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 98
@@ -402,7 +366,6 @@
     "region": "Mirror Corridor",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 52,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 99
@@ -412,7 +375,6 @@
     "region": "Concrete Passage 2",
     "original_item": "Red Herb",
     "condition": {},
-    "locval": 95,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 101
@@ -422,7 +384,6 @@
     "region": "Concrete Passage 2",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 96,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 102
@@ -432,7 +393,6 @@
     "region": "Garden Shed",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 42,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 103
@@ -442,7 +402,6 @@
     "region": "Mirror Corridor",
     "original_item": "Golden Arrow",
     "condition": {},
-    "locval": 51,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 105
@@ -456,7 +415,6 @@
         "Golden Arrow"
       ]
     },
-    "locval": 100,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 106
@@ -473,7 +431,6 @@
         "Jewelry Box - Mask Without All"
       ]
     },
-    "locval": 102,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 107
@@ -483,7 +440,6 @@
     "region": "Bathroom",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 32,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 108
@@ -499,7 +455,6 @@
         "Star Crest"
       ]
     },
-    "locval": 106,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 109
@@ -513,7 +468,6 @@
         "Wind Crest"
       ]
     },
-    "locval": 104,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 110
@@ -527,7 +481,6 @@
         "Wind Crest"
       ]
     },
-    "locval": 103,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 111
@@ -541,7 +494,6 @@
         "Wind Crest"
       ]
     },
-    "locval": 105,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 112
@@ -551,7 +503,6 @@
     "region": "Power Maze A",
     "original_item": "Fuel Supply Capsule - Empty",
     "condition": {},
-    "locval": 178,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 114
@@ -565,7 +516,6 @@
         "Hexagon Crank"
       ]
     },
-    "locval": 112,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 116
@@ -575,7 +525,6 @@
     "region": "Visual Data Room",
     "original_item": "First Aid Spray",
     "condition": {},
-    "locval": 160,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 117
@@ -585,7 +534,6 @@
     "region": "'O' Room",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 169,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 118
@@ -599,7 +547,6 @@
         "42 - Fireplace in Plant Room"
       ]
     },
-    "locval": 44,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 119
@@ -613,7 +560,6 @@
         "42 - Fireplace in Plant Room"
       ]
     },
-    "locval": 46,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 120
@@ -627,7 +573,6 @@
         "42 - Fireplace in Plant Room"
       ]
     },
-    "locval": 45,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 121
@@ -646,7 +591,6 @@
     "region": "Small Library",
     "original_item": "Dog Whistle",
     "condition": {},
-    "locval": 82,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 124
@@ -656,7 +600,6 @@
     "region": "Mining Area",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 111,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 125
@@ -666,7 +609,6 @@
     "region": "Pass Code Corridor",
     "original_item": "First Aid Box - Mixed Herbs (G+G)",
     "condition": {},
-    "locval": 164,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 127
@@ -676,7 +618,6 @@
     "region": "Dining Room",
     "original_item": "Blue Gemstone",
     "condition": {},
-    "locval": 2,
     "game_flag": 130
   },
   {
@@ -688,7 +629,6 @@
         "Gold Emblem"
       ]
     },
-    "locval": 3,
     "game_flag": 131
   },
   {
@@ -704,7 +644,6 @@
     "region": "Bar",
     "original_item": "Musical Score - Book",
     "condition": {},
-    "locval": 15,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 133
@@ -729,7 +668,6 @@
     "region": "Outside Boiler",
     "original_item": "Herbicide",
     "condition": {},
-    "locval": 28,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 136
@@ -739,7 +677,6 @@
     "region": "Courtyard Study",
     "original_item": "Metal Object",
     "condition": {},
-    "locval": 34,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 137
@@ -755,7 +692,6 @@
         "Fishhook"
       ]
     },
-    "locval": 92,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 138
@@ -765,7 +701,6 @@
     "region": "Fish Tank Room",
     "original_item": "Lure Of A Bee",
     "condition": {},
-    "locval": 91,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 139
@@ -775,7 +710,6 @@
     "region": "Fish Tank Room",
     "original_item": "Bee Specimen",
     "condition": {},
-    "locval": 90,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 140
@@ -785,7 +719,6 @@
     "region": "Fish Tank Room",
     "original_item": "Fishhook",
     "condition": {},
-    "locval": 89,
     "forbid_item": [],
     "game_flag": 141
   },
@@ -794,7 +727,6 @@
     "region": "Trophy Room",
     "original_item": "Yellow Gemstone",
     "condition": {},
-    "locval": 62,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 142
@@ -804,7 +736,6 @@
     "region": "Trophy Room",
     "original_item": "Red Gemstone",
     "condition": {},
-    "locval": 61,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 143
@@ -814,7 +745,6 @@
     "region": "Operating Room",
     "original_item": "First Aid Box - Green Herb",
     "condition": {},
-    "locval": 172,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 162
@@ -824,7 +754,6 @@
     "region": "Straight Passage",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 120,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 163
@@ -834,7 +763,6 @@
     "region": "Straight Passage",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 119,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 164
@@ -844,7 +772,6 @@
     "region": "Zigzag Path",
     "original_item": "Red Herb",
     "condition": {},
-    "locval": 110,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 166
@@ -854,7 +781,6 @@
     "region": "Dining Room 2F",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 49,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 167
@@ -864,7 +790,6 @@
     "region": "Boulder Passage 1",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 117,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 168
@@ -874,7 +799,6 @@
     "region": "Boulder Passage 2",
     "original_item": "First Aid Box - First Aid Spray",
     "condition": {},
-    "locval": 121,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 169
@@ -884,7 +808,6 @@
     "region": "Operating Room",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 171,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 171
@@ -894,7 +817,6 @@
     "region": "Operating Room",
     "original_item": "Magnum Rounds",
     "condition": {},
-    "locval": 170,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 172
@@ -904,7 +826,6 @@
     "region": "X-ray Room B",
     "original_item": "Incendiary Rounds",
     "condition": {},
-    "locval": 165,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 174
@@ -914,7 +835,6 @@
     "region": "Power Maze B",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 179,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 175
@@ -924,7 +844,6 @@
     "region": "Dining Room",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 1,
     "forbid_item": [],
     "game_flag": 177
   },
@@ -933,7 +852,6 @@
     "region": "Outside Boiler",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 29,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 179
@@ -943,7 +861,6 @@
     "region": "Outside Boiler",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 30,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 180
@@ -953,7 +870,6 @@
     "region": "Outside Boiler",
     "original_item": "Red Herb",
     "condition": {},
-    "locval": 31,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 181
@@ -963,7 +879,6 @@
     "region": "Courtyard Study",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 33,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 184
@@ -973,7 +888,6 @@
     "region": "Courtyard Study",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 35,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 185
@@ -983,7 +897,6 @@
     "region": "Bedroom",
     "original_item": "First Aid Box - First Aid Spray",
     "condition": {},
-    "locval": 84,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 186
@@ -993,7 +906,6 @@
     "region": "Bedroom",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 86,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 187
@@ -1003,7 +915,6 @@
     "region": "Bedroom",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 87,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 188
@@ -1013,7 +924,6 @@
     "region": "Trophy Room",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 63,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 190
@@ -1023,7 +933,6 @@
     "region": "Trophy Room",
     "original_item": "Grenade Rounds",
     "condition": {},
-    "locval": 60,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 191
@@ -1033,7 +942,6 @@
     "region": "'L' Corridor",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 21,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 192
@@ -1043,7 +951,6 @@
     "region": "'L' Corridor",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 20,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 193
@@ -1117,7 +1024,6 @@
         "Herbicide"
       ]
     },
-    "locval": 16,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 199
@@ -1127,7 +1033,6 @@
     "region": "Mirror Room",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 23,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 200
@@ -1137,7 +1042,6 @@
     "region": "Large Art Room",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 22,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 201
@@ -1147,7 +1051,6 @@
     "region": "Mirror Room",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 25,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 202
@@ -1157,7 +1060,6 @@
     "region": "Mirror Room",
     "original_item": "Jewelry Box - Emblem Key",
     "condition": {},
-    "locval": 24,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 206
@@ -1167,7 +1069,6 @@
     "region": "Living Room",
     "original_item": "Shotgun",
     "condition": {},
-    "locval": 181,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 207
@@ -1177,7 +1078,6 @@
     "region": "Living Room",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 27,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 209
@@ -1187,7 +1087,6 @@
     "region": "Living Room",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 26,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 211
@@ -1201,7 +1100,6 @@
         "Dog Whistle"
       ]
     },
-    "locval": 48,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 215
@@ -1211,7 +1109,6 @@
     "region": "Pillar Room",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 71,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 217
@@ -1221,7 +1118,6 @@
     "region": "Pillar Room",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 70,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 218
@@ -1231,7 +1127,6 @@
     "region": "Concrete Passage 1",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 99,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 220
@@ -1241,7 +1136,6 @@
     "region": "Enrico Room",
     "original_item": "Hexagon Crank",
     "condition": {},
-    "locval": 116,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 224
@@ -1251,7 +1145,6 @@
     "region": "Entry Corridor",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 134,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 225
@@ -1261,7 +1154,6 @@
     "region": "Entry Corridor",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 133,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 226
@@ -1271,7 +1163,6 @@
     "region": "Entry Corridor",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 132,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 227
@@ -1281,7 +1172,6 @@
     "region": "Residence Storeroom",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 136,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 228
@@ -1291,7 +1181,6 @@
     "region": "Residence Storeroom",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 135,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 229
@@ -1301,7 +1190,6 @@
     "region": "Rec Room",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 140,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 231
@@ -1311,7 +1199,6 @@
     "region": "Rec Room",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 141,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 232
@@ -1321,7 +1208,6 @@
     "region": "Rec Room",
     "original_item": "First Aid Box - Mixed Herbs (G+B)",
     "condition": {},
-    "locval": 143,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 233
@@ -1331,7 +1217,6 @@
     "region": "Rec Room",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 144,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 234
@@ -1341,7 +1226,6 @@
     "region": "Rec Room",
     "original_item": "Red Book",
     "condition": {},
-    "locval": 142,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 235
@@ -1351,7 +1235,6 @@
     "region": "Morgue",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 173,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 236
@@ -1361,7 +1244,6 @@
     "region": "Laboratory Lounge",
     "original_item": "Grenade Rounds",
     "condition": {},
-    "locval": 177,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 237
@@ -1371,7 +1253,6 @@
     "region": "Laboratory Lounge",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 175,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 239
@@ -1381,7 +1262,6 @@
     "region": "Laboratory Lounge",
     "original_item": "First Aid Spray",
     "condition": {},
-    "locval": 176,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 240
@@ -1391,7 +1271,6 @@
     "region": "X-ray Room B",
     "original_item": "Slide Filter",
     "condition": {},
-    "locval": 166,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 247
@@ -1401,7 +1280,6 @@
     "region": "Control Room",
     "original_item": "First Aid Box - Mixed Herbs (G+G)",
     "condition": {},
-    "locval": 152,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 249
@@ -1411,7 +1289,6 @@
     "region": "Morgue",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 174,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 251
@@ -1421,7 +1298,6 @@
     "region": "Room 001",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 138,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 256
@@ -1431,7 +1307,6 @@
     "region": "Item Box Room",
     "original_item": "Ink Ribbon",
     "condition": {},
-    "locval": 156,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 258
@@ -1441,7 +1316,6 @@
     "region": "Winding Underground Passage",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 124,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 259
@@ -1451,7 +1325,6 @@
     "region": "Winding Underground Passage",
     "original_item": "Red Herb",
     "condition": {},
-    "locval": 125,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 260
@@ -1465,7 +1338,6 @@
         "Blue Gemstone"
       ]
     },
-    "locval": 13,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 321
@@ -1475,7 +1347,6 @@
     "region": "Armor Room",
     "original_item": "Jewelry Box - Mask Without All",
     "condition": {},
-    "locval": 79,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 322
@@ -1485,7 +1356,6 @@
     "region": "Large Gallery",
     "original_item": "Mask Without Mouth",
     "condition": {},
-    "locval": 18,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 323
@@ -1495,7 +1365,6 @@
     "region": "Library",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 65,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 324
@@ -1505,7 +1374,6 @@
     "region": "Heliport",
     "original_item": "Signal Rockets",
     "condition": {},
-    "locval": null,
     "forbid_item": [],
     "game_flag": 325
   },
@@ -1514,7 +1382,6 @@
     "region": "Outside Patio",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 68,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 326
@@ -1524,7 +1391,6 @@
     "region": "Outside Patio",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 69,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 327
@@ -1534,7 +1400,6 @@
     "region": "Outside Patio",
     "original_item": "Dagger",
     "condition": {},
-    "locval": 67,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 328
@@ -1544,7 +1409,6 @@
     "region": "Library",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 64,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 329
@@ -1554,7 +1418,6 @@
     "region": "Researcher's Bedroom",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 8,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 330
@@ -1564,7 +1427,6 @@
     "region": "Resting Room",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 81,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 331
@@ -1574,7 +1436,6 @@
     "region": "Generator Room",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 115,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 332
@@ -1584,7 +1445,6 @@
     "region": "Outside Patio",
     "original_item": "Grenade Launcher - Grenade Rounds",
     "condition": {},
-    "locval": 37,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 334
@@ -1594,7 +1454,6 @@
     "region": "Room 001",
     "original_item": "Self-Defense Gun",
     "condition": {},
-    "locval": 137,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 339
@@ -1604,7 +1463,6 @@
     "region": "Room 001 Bathroom",
     "original_item": "Control Room Key",
     "condition": {},
-    "locval": 139,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 340
@@ -1627,7 +1485,6 @@
     "region": "Generator Room",
     "original_item": "Shaft",
     "condition": {},
-    "locval": 114,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 343
@@ -1641,7 +1498,6 @@
         "Yellow Gemstone"
       ]
     },
-    "locval": 14,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 345
@@ -1651,7 +1507,6 @@
     "region": "Main Garden",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 108,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 346
@@ -1661,7 +1516,6 @@
     "region": "Main Garden",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 109,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 348
@@ -1671,7 +1525,6 @@
     "region": "West Wing Outer Stairway",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 4,
     "forbid_item": [],
     "game_flag": 349
   },
@@ -1679,7 +1532,6 @@
     "name": "WWOS - Left Herb by Chairs",
     "region": "West Wing Outer Stairway",
     "original_item": "Green Herb",
-    "locval": 5,
     "condition": {},
     "forbid_item": [],
     "game_flag": 350
@@ -1689,7 +1541,6 @@
     "region": "West Wing Outer Stairway",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 6,
     "forbid_item": [],
     "game_flag": 351
   },
@@ -1698,7 +1549,6 @@
     "region": "Gallery",
     "original_item": "Insecticide",
     "condition": {},
-    "locval": 147,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 354
@@ -1708,7 +1558,6 @@
     "region": "Gallery",
     "original_item": "Key for Room 003",
     "condition": {},
-    "locval": 148,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 355
@@ -1718,7 +1567,6 @@
     "region": "Aqua Ring Storage",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 153,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 358
@@ -1728,7 +1576,6 @@
     "region": "Deer Room",
     "original_item": "Red Herb",
     "condition": {},
-    "locval": 88,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 361
@@ -1738,7 +1585,6 @@
     "region": "Library",
     "original_item": "Last Book Volume 2",
     "condition": {},
-    "locval": 66,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 364
@@ -1748,7 +1594,6 @@
     "region": "Garbage Compactor Room",
     "original_item": "Broken Flamethrower",
     "condition": {},
-    "locval": 123,
     "forbid_item": [],
     "randomized": 0,
     "game_flag": 365
@@ -1758,7 +1603,6 @@
     "region": "Room 002 Bathroom",
     "original_item": "Key for Room 001",
     "condition": {},
-    "locval": 145,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 366
@@ -1768,7 +1612,6 @@
     "region": "Researcher's Bedroom",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 9,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 367
@@ -1778,7 +1621,6 @@
     "region": "Heliport",
     "original_item": "Rocket Launcher",
     "condition": {},
-    "locval": null,
     "forbid_item": [],
     "game_flag": 368
   },
@@ -1787,7 +1629,6 @@
     "region": "Generator Room",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 113,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 373
@@ -1797,7 +1638,6 @@
     "region": "Underground Storage Room",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 127,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 375
@@ -1807,7 +1647,6 @@
     "region": "Underground Storage Room",
     "original_item": "Magnum Rounds",
     "condition": {},
-    "locval": 126,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 376
@@ -1817,7 +1656,6 @@
     "region": "Underground Storage Room",
     "original_item": "Battery Pack",
     "condition": {},
-    "locval": 128,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 378
@@ -1827,7 +1665,6 @@
     "region": "Gallery",
     "original_item": "Red Herb",
     "condition": {},
-    "locval": 149,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 379
@@ -1837,7 +1674,6 @@
     "region": "Gallery",
     "original_item": "Handgun Magazine",
     "condition": {},
-    "locval": 146,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 381
@@ -1847,7 +1683,6 @@
     "region": "Aqua Ring Water Tank",
     "original_item": "Gallery Key",
     "condition": {},
-    "locval": 154,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 384
@@ -1857,7 +1692,6 @@
     "region": "Visual Data Room",
     "original_item": "MO Disk 3",
     "condition": {},
-    "locval": 161,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 385
@@ -1867,7 +1701,6 @@
     "region": "X-ray Room A",
     "original_item": "X-ray of GAIL",
     "condition": {},
-    "locval": 168,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 386
@@ -1877,7 +1710,6 @@
     "region": "Spider Room",
     "original_item": "Survival Knife",
     "condition": {},
-    "locval": 118,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 387
@@ -1887,7 +1719,6 @@
     "region": "Lisa's Room",
     "original_item": "Jewelry Box - Stone Ring",
     "condition": {},
-    "locval": 129,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 388
@@ -1897,7 +1728,6 @@
     "region": "Aqua Ring Entry",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 151,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 389
@@ -1907,7 +1737,6 @@
     "region": "Aqua Ring Exit",
     "original_item": "Magnum Rounds",
     "condition": {},
-    "locval": 155,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 390
@@ -1917,7 +1746,6 @@
     "region": "Underground Statue Room",
     "original_item": "Cylinder",
     "condition": {},
-    "locval": 122,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 391
@@ -1927,7 +1755,6 @@
     "region": "Laboratory Stairway",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 158,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 395
@@ -1937,7 +1764,6 @@
     "region": "Laboratory Stairway",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 157,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 396
@@ -1947,7 +1773,6 @@
     "region": "Visual Data Room",
     "original_item": "Key For Power Area",
     "condition": {},
-    "locval": 163,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 400
@@ -1957,7 +1782,6 @@
     "region": "Lisa's Room",
     "original_item": "Green Herb",
     "condition": {},
-    "locval": 131,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 402
@@ -1967,7 +1791,6 @@
     "region": "Lisa's Room",
     "original_item": "Blue Herb",
     "condition": {},
-    "locval": 130,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 403
@@ -1977,7 +1800,6 @@
     "region": "Laboratory Stairway",
     "original_item": "MO Disk 2",
     "condition": {},
-    "locval": 159,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 406
@@ -1987,7 +1809,6 @@
     "region": "X-ray Room A",
     "original_item": "X-ray of CLARK",
     "condition": {},
-    "locval": 167,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 407
@@ -1997,7 +1818,6 @@
     "region": "Visual Data Room",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 162,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 408
@@ -2007,7 +1827,6 @@
     "region": "Graveyard",
     "original_item": "Shotgun Shells",
     "condition": {},
-    "locval": 17,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 462
@@ -2024,7 +1843,6 @@
         "Mask Without Nose"
       ]
     },
-    "locval": 101,
     "forbid_item": [],
     "force_item": "",
     "game_flag": 463
