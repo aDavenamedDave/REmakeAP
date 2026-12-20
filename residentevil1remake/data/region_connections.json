@@ -238,7 +238,7 @@
         "from": "Dark Corridor",
         "to": "Courtyard Study",
         "condition":{
-            "items": ["Emblem Key", "Red Gemstone"]
+            "items": ["Jewelry Box - Emblem Key", "Red Gemstone"]
         }
     },
     {

@@ -97,8 +97,9 @@ class ResidentEvil1Remake(World):
                     location.item_rule = lambda item: not item.advancement
                 #end if
   ######################################################################################################################################################################################################################              
-               # if self._format_option_text(self.options.early_weapon_for_chris) == 'True': not sure if this is done right so commented out for now
-                    # something that makes "MH - Main Hall Floor" location guaranteed to be one of the weapons available to chris
+               # if self._format_option_text(self.options.early_weapon_for_chris) == 'Earlygun': not sure if this is done right so commented out for now
+                # elif self._format_option_text(self.options.early_weapon_for_chris) == 'Plant':    
+                    # something that makes "MH - Main Hall Floor" location guaranteed to be one of the weapons available to chris for first option; guarantee a weapon before plant 42 for plant
  ####################################################################################################################################################################################################
                     
                 
@@ -214,63 +215,6 @@ class ResidentEvil1Remake(World):
             pool.remove(eligible_items[0])
 
         self.multiworld.itempool += pool
-        
-    def generate_output(self, output_directory: str) -> None:
-        import os
-
-        char = self._get_character()
-        filename = f"ItemList{'Jill' if char == 'jill' else 'Chris'}Normal.txt"
-
-        # Build locval -> itemval mapping from AP-placed items
-        # locval is the index used by Ben Powell's randomizer (0-179)
-        locval_to_itemval = {}
-
-        scenario_locations = self.source_locations[self.player]
-
-        # Build a lookup dict from location address -> AP location object
-        # This avoids name mismatch issues (region names get a suffix like (J) added by Data.py)
-        address_to_ap_location = {loc.address: loc for loc in self.multiworld.get_locations(self.player) if loc.address}
-
-        for loc_name, loc_data in scenario_locations.items():
-            locval = loc_data.get('locval')
-            if locval is None or locval >= 180:
-                continue  # skip non-randomizable locations and locval 180/181
-
-            # Get the item placed at this location by AP using address
-            loc_address = loc_data.get('id')
-            ap_location = address_to_ap_location.get(loc_address)
-            if ap_location is None:
-                locval_to_itemval[locval] = -1
-                continue
-            placed_item = ap_location.item
-
-            if placed_item is None:
-                locval_to_itemval[locval] = -1
-                continue
-
-            # If location is not randomized, write its locval (signals randomizer to leave it untouched)
-            if loc_data.get('randomized') == 0:
-                locval_to_itemval[locval] = locval
-            else:
-                # Use the itemval of the AP-placed item
-                item_data = self.item_name_to_item.get(placed_item.name, {})
-                locval_to_itemval[locval] = item_data.get('itemval', -1)
-
-        with open(os.path.join(output_directory, filename), "w") as f:
-            for locval in range(180):
-                itemval = locval_to_itemval.get(locval, -1)  # -1 for missing locvals (e.g. 39 for Jill)
-                f.write(f"{itemval}\n")
-
-            # Enemy rando data (not randomized for now, all -1)
-            f.write("ENEMYRANDODATA\n")
-            f.write(("-1\n") * 53)
-
-            # Door rando data (not randomized for now, all -1)
-            f.write("DOORRANDODATA\n")
-            f.write(("-1\n") * 220)
-
-            # Lock rando data
-            f.write("LOCKRANDODATA\n")
 
     ##############
     #

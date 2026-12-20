@@ -49,12 +49,14 @@ class AllowProgressionInLab(Choice):
 #class EarlyWeaponforChris(Choice):
  #   """Chris doesn't start with a gun. This option lets people who want to guarantee Jill's Handgun at the start is guaranteed to be a weapon. For those
   #  who aren't or don't enjoy playing through with a knife. This won't do anything for Jill as she starts with a gun.
-   # False: You don't need any guns and don't mind the game taunting you with ammo you can't use yet. This can cause a majority of the game to be knife only
-    #True:  (Default) Jill's Handgun is randomized between handgun, broken shotgun (to get the shotgun), and magnum
+   # Nohelp: You don't need any guns and don't mind the game taunting you with ammo you can't use yet. This can cause a majority of the game to be knife only
+    #Plant: Guarantee Chris can get a weapon prior to plant 42 fight. ... I don't know how to do that yet
+    #Earlygun:  (Default) Jill's Handgun is randomized between handgun, broken shotgun (to get the shotgun), and magnum
    # """
 #    display_name = "Early Weapon for Chris"
- #   option_false = 0
-  #  option_true = 1
+ #   option_nohelp = 0
+  #  option_earlygun = 1
+    #option_plant = 2
    # default = 1
     
 
