@@ -470,7 +470,7 @@
         "Mask Without Nose",
         "Mask Without Eyes",
         "Mask Without Mouth",
-        "Mask Without All"
+        "Jewelry Box - Mask Without All"
       ]
     },
     "locval": 102,
@@ -2018,7 +2018,7 @@
     "original_item": "Shotgun Shells",
     "condition": {
       "items": [
-        "Mask Without All",
+        "Jewelry Box - Mask Without All",
         "Mask Without Eyes",
         "Mask Without Mouth",
         "Mask Without Nose"
@@ -2049,7 +2049,7 @@
         "Jewelry Box - Stone Ring",
         "Last Book Volume 1",
         "Last Book Volume 2",
-        "Emblem Key",
+        "Jewelry Box - Emblem Key",
         "Wooden Emblem",
         "Gold Emblem",
         "Book of Curses",

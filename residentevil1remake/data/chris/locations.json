@@ -20,7 +20,6 @@
             "Metal Object",
             "Last Book Volume 1",
             "Last Book Volume 2",
-            "Emblem Key",
             "Wooden Emblem",
             "Gold Emblem",
             "Book of Curses",
@@ -63,7 +62,7 @@
             "Fuel Supply Capsule - Empty",
             "Fuel Supply Capsule - Filled And Open",
             "Fuel Supply Capsule - Filled And Closed",
-            "Emblem Key",
+            "Jewelry Box - Emblem Key",
             "Shaft",
             "Insecticide",
             "Herbicide",
@@ -548,7 +547,7 @@
                 "Mask Without Nose",
                 "Mask Without Eyes",
                 "Mask Without Mouth",
-                "Mask Without All"
+                "Jewelry Box - Mask Without All"
             ]
         },
         "forbid_item": [],
@@ -1207,7 +1206,7 @@
     {
         "name": "MR - Cabinet",
         "region": "Mirror Room",
-        "original_item": "Emblem Key",
+        "original_item": "Jewelry Box - Emblem Key",
         "condition": {},
         "forbid_item": [],
         "force_item": "",
@@ -1515,7 +1514,7 @@
     {
         "name": "AR - Armor Puzzle",
         "region": "Armor Room",
-        "original_item": "Mask Without All",
+        "original_item": "Jewelry Box - Mask Without All",
         "condition": {},
         "forbid_item": [],
         "force_item": "",
@@ -2031,7 +2030,7 @@
         "original_item": "Shotgun Shells",
         "condition": {
             "items": [
-                "Mask Without All",
+                "Jewelry Box - Mask Without All",
                 "Mask Without Eyes",
                 "Mask Without Mouth",
                 "Mask Without Nose"
@@ -2052,7 +2051,7 @@
                 "Metal Object",
                 "Last Book Volume 1",
                 "Last Book Volume 2",
-                "Emblem Key",
+                "Jewelry Box - Emblem Key",
                 "Wooden Emblem",
                 "Gold Emblem",
                 "Book of Curses",
